@@ -1,3 +1,6 @@
+This repo provides details for implementation of GAA procedures and details of the inventory management and multiserver queuing problems in Section 6 of the paper: "Sequential Additivity in Distributionally Robust Ranking and Selection".
+
+
 # Appendix D: Supplement to Section 6
 
 ## D.1. Implementation Details of GAA Procedures
